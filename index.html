@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeStay | Premium Hotel Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <div class="container">
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fas fa-hotel"></i> <span>LUXE</span>STAY
+            </div>
+            <nav>
+                <ul>
+                    <li class="active"><a href="#"><i class="fas fa-th-large"></i> Dashboard</a></li>
+                    <li><a href="#"><i class="fas fa-door-open"></i> Rooms</a></li>
+                    <li><a href="#"><i class="fas fa-calendar-check"></i> Bookings</a></li>
+                    <li><a href="#"><i class="fas fa-users"></i> Guests</a></li>
+                    <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+                </ul>
+            </nav>
+            <div class="user-card">
+                <div class="user-info">
+                    <p class="name">Priyank Patel</p>
+                    <p class="role">Admin Manager</p>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header>
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search for guests or rooms...">
+                </div>
+                <div class="header-actions">
+                    <button class="btn-primary">+ New Booking</button>
+                    <div class="notif"><i class="fas fa-bell"></i></div>
+                </div>
+            </header>
+
+            <section class="stats-container">
+                <div class="stat-box">
+                    <i class="fas fa-bed"></i>
+                    <div>
+                        <p>Total Rooms</p>
+                        <h3>150</h3>
+                    </div>
+                </div>
+                <div class="stat-box">
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <p>Occupied</p>
+                        <h3>124</h3>
+                    </div>
+                </div>
+                <div class="stat-box highlight">
+                    <i class="fas fa-dollar-sign"></i>
+                    <div>
+                        <p>Earnings</p>
+                        <h3>$4,250</h3>
+                    </div>
+                </div>
+            </section>
+
+            <section class="table-container">
+                <h2>Recent Room Activity</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Guest Name</th>
+                            <th>Room Type</th>
+                            <th>Check In</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="bookingTable">
+                        </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
